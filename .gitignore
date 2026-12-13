@@ -1,0 +1,11 @@
+# Compiled output
+out/
+*.class
+
+# IntelliJ local state
+.idea/workspace.xml
+.idea/shelf/
+.idea/libraries/
+
+# The data file the program writes while it runs
+library.csv
